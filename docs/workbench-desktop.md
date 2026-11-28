@@ -3,10 +3,6 @@ layout: doc
 ---
 # Using the Windows Workbench
 
-::: info
-This page reflects EvergreenUI **2.0.10**, the first stable release in the v2 series.
-:::
-
 ## Launching the Workbench
 
 Import the module and run `Start-EvergreenWorkbench` to open the Workbench window:
@@ -46,6 +42,8 @@ The Apps view lists every application in the Evergreen catalog. Select an applic
 - **Favourites** - click the star to pin an application to the top of the list. Favourites are saved in your Workbench settings.
 - **Resize** - drag the divider to change the width of the application list. The width is remembered.
 
+![The Workbench Apps view](img/ui/workbench.png)
+
 ### Filtering versions
 
 The filter panel adapts to the properties the selected application returns, such as Architecture, Channel, Language, Type or Release. Each filter is a multi-select drop-down:
@@ -79,6 +77,8 @@ Each queue row shows the application, Version, Architecture, Status, URI and, af
 
 The download folder is saved in your settings and is shown beside the queue. A progress bar tracks the active download.
 
+![The Workbench Apps view with an active download](img/ui/workbench-apps-download.png)
+
 ### Maintenance
 
 The **Actions...** menu on the Apps view provides maintenance tasks:
@@ -104,6 +104,8 @@ The Library view reads and manages an initialised [Evergreen library](/newlibrar
 
 The top table lists each application with its **Versions** count and **Location**. The bottom table lists the versions of the selected application, including Version, Architecture, Type, the local installer **Location** (hover to see the full path) and URI. Right-click either table and choose **Open folder** to open the application or installer folder.
 
+![The Workbench Library view](img/ui/workbench-library.png)
+
 ### Removing content
 
 Removal is independent of Evergreen's retention command:
@@ -119,7 +121,7 @@ Removal cannot be undone. If deletion stops before the manifest is written, rows
 
 ## Packages
 
-The Packages view has two tabs, **Definitions** and **Install**. In **Definitions**, select a definition to view its details and any validation error in the resizable panel beside the list. See [Packages, definitions and local install](/workbench-packages) for details.
+The Packages view has two tabs, **Definitions** and **Install**. In **Definitions**, select a definition to view its details and any validation error in the resizable panel beside the list. See [Packages, definitions and local install](/workbench-packages) for details. Click **Update definitions** to update the definition file with the latest version details gathered via Evergreen.
 
 ## Intune
 
@@ -132,6 +134,8 @@ The Nerdio view connects to Azure and the Nerdio Manager API, compares Shell App
 ## Settings
 
 The Settings view shows the folders saved for each workflow and the appearance options.
+
+![The Workbench Settings view](img/ui/workbench-settings.png)
 
 **Saved folders**
 
@@ -170,6 +174,8 @@ Settings and saved interface state are stored in `%APPDATA%\EvergreenWorkbench\s
 The About view shows Workbench metadata (name, version, prerelease label, project URI and description) and a **Dependencies** table listing each module with its purpose, the minimum version, the highest **Installed** version discoverable locally and the version **Loaded (window)** in the Workbench runspace. Loaded versions can differ from your calling session or a background job.
 
 Status refreshes when About opens and on request. It never installs, updates or imports optional dependencies, and if a refresh fails the previous results stay visible and are marked stale.
+
+![The Workbench About view](img/ui/workbench-about.png)
 
 ## Using the commands without the window
 

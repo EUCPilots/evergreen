@@ -5,10 +5,6 @@ layout: doc
 
 The Evergreen Workbench is a graphical interface for exploring application version data from the [Evergreen](/about) PowerShell module. It is available in two editions - a **Windows Workbench**, and a **Web Workbench** that runs in any modern browser.
 
-::: info
-EvergreenUI **2.0.10** is the first stable release in the v2 series.
-:::
-
 ## Windows vs Web
 
 | | Windows Workbench | Web Workbench |

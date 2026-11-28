@@ -28,6 +28,8 @@ Use **Save setup** to persist the non-secret values. The client secret is cleare
 
 Required modules are `Az.Accounts`, `Az.Resources` and `Az.Storage`; they load only when needed.
 
+![The Workbench Nerdio Settings view](img/ui/workbench-nerdio-settings.png)
+
 ## Shell Apps tab
 
 Enter or browse to the **Shell App definitions folder** (containing `Definition.json` files and scripts), choose **Save setup**, then **Load and compare**. The comparison table shows each **Local app**, its matched **Nerdio app**, versions and status.
@@ -39,6 +41,8 @@ Only valid Evergreen-backed definitions can be published:
 - Current apps, duplicate matches and unsupported sources are blocked.
 
 The resolved installer is uploaded directly to blob storage. Local definitions are not changed.
+
+![The Workbench Nerdio Shell Apps view](img/ui/workbench-nerdio.png)
 
 ### Publishing
 

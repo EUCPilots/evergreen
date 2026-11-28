@@ -3,10 +3,6 @@ layout: doc
 ---
 # Installing the Windows Workbench
 
-::: info
-EvergreenUI **2.0.10** is the first stable release in the v2 series.
-:::
-
 ## Requirements
 
 | Requirement | Minimum version |

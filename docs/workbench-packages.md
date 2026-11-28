@@ -23,6 +23,8 @@ The table lists each definition's Application, Publisher, Version, Architecture 
 
 **Update definitions** resolves the latest Evergreen artifact for each definition and updates the `App.json` version, setup-file metadata and detection rules in place. Stored `Application.Filter` expressions are parsed by a constrained evaluator rather than executed as PowerShell. Only supported Evergreen queries (`Get-EvergreenApp` and `Get-VcList`) and `Where-Object` predicates are resolved. The list reloads when the update completes, and failures for individual definitions are preserved and reported.
 
+![The Workbench Packages view](img/ui/workbench-packages.png)
+
 ## Install tab
 
 Install tests the installer resolved from a definition on the local machine. It is not a deployment package and is not a gate for publishing to Intune or Nerdio.
@@ -42,6 +44,8 @@ When you open Install, the Workbench refreshes definitions and local detection. 
 Use **Find latest versions** to query the Evergreen catalog on request, select rows, then choose **Install selected**. A single confirmation covers the batch, and each application reports its own result: `Installed`, `Failed`, `Blocked` or `Skipped`. Use **Hide incompatible** to hide blocked rows for the current session.
 
 Detection rules support File, Registry and MSI types. If the Workbench is not elevated, installers may prompt for UAC.
+
+![The Workbench Install view](img/ui/workbench-install.png)
 
 ### Architecture checks
 

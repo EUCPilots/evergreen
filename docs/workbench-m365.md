@@ -19,7 +19,7 @@ The **Intune** and **Nerdio** views each have a **Microsoft 365 Apps** tab that 
 
 Nerdio build-only can use **API only** sign-in. Nerdio publishing also needs the connected Azure tenant, subscription and storage destination.
 
-![The Workbench Nerdio Microsoft 365 Apps view](img/ui/workbench-nerdio-m365.png)
+![The Workbench Nerdio Microsoft 365 Apps view](/img/ui/workbench-nerdio-m365.png)
 
 ## Required files
 
@@ -38,7 +38,7 @@ An installed Office version may be newer than the preview, so Intune detection a
 The `TenantId` property and the company `AppSettings\Setup Name="Company"` value are written to the configuration, but Microsoft does not document them as tenant association or company configuration. The signed-in tenant is not proof that Office is associated with it. Microsoft's [`TenantAssociationKey`](https://learn.microsoft.com/microsoft-365-apps/deploy/office-deployment-tool-configuration-options#tenantassociationkey-property-part-of-property-element) is a different value.
 :::
 
-![The Workbench Intune Microsoft 365 Apps view](img/ui/workbench-intune-m365.png)
+![The Workbench Intune Microsoft 365 Apps view](/img/ui/workbench-intune-m365.png)
 
 ## Publishing
 

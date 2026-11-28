@@ -28,7 +28,7 @@ Use **Save setup** to persist the non-secret values. The client secret is cleare
 
 Required modules are `Az.Accounts`, `Az.Resources` and `Az.Storage`; they load only when needed.
 
-![The Workbench Nerdio Settings view](img/ui/workbench-nerdio-settings.png)
+![The Workbench Nerdio Settings view](/img/ui/workbench-nerdio-settings.png)
 
 ## Shell Apps tab
 
@@ -42,7 +42,7 @@ Only valid Evergreen-backed definitions can be published:
 
 The resolved installer is uploaded directly to blob storage. Local definitions are not changed.
 
-![The Workbench Nerdio Shell Apps view](img/ui/workbench-nerdio.png)
+![The Workbench Nerdio Shell Apps view](/img/ui/workbench-nerdio.png)
 
 ### Publishing
 

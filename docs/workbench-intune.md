@@ -27,7 +27,7 @@ Sign-in uses `Connect-EwIntune`. An optional **Tenant ID** can be supplied. Toke
 
 Ambiguous Intune matches are distinguished from linked supersedence chains, and duplicate definition GUIDs are flagged so they can be fixed in the definition.
 
-![The Workbench Intune view](img/ui/workbench-intune.png)
+![The Workbench Intune view](/img/ui/workbench-intune.png)
 
 ### Update apps and supersedence
 

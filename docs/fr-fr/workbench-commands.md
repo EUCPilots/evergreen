@@ -7,7 +7,7 @@ layout: doc
 Windows Workbench (EvergreenUI) est actuellement en préversion. Les fonctionnalités et les commandes peuvent changer avant la version stable.
 :::
 
-L’importation du module EvergreenUI expose une API PowerShell sans interface graphique, sans charger WPF. La fenêtre Workbench appelle les mêmes commandes publiques ; toutes ses fonctions peuvent donc être scriptées. Utilisez `Get-Help <command> -Full` pour consulter les paramètres et les exemples.
+L’importation du module EvergreenUI expose une API PowerShell sans interface graphique, sans charger WPF. Pour ses commandes, le module charge la version installée la plus récente d’Evergreen. La fenêtre Workbench appelle les mêmes commandes publiques ; toutes ses fonctions peuvent donc être scriptées. Utilisez `Get-Help <command> -Full` pour consulter les paramètres et les exemples.
 
 ```powershell
 Import-Module EvergreenUI

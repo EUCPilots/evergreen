@@ -3,10 +3,6 @@ layout: doc
 ---
 # パッケージ、定義、ローカル インストール
 
-::: warning プレリリース
-Windows Workbench (EvergreenUI) は現在プレリリースです。安定版リリースまでに機能やコマンドが変更される可能性があります。
-:::
-
 **Packages** ビューでは `App.json` 定義を使用します。定義には、アプリケーション、Evergreen で最新のインストーラーを検索する方法、コンピューター上でアプリを検出する方法が記述されています。同じ定義をローカル インストールと Intune への公開に使用します。
 
 定義は [evergreen-packages](https://github.com/EUCPilots/evergreen-packages) リポジトリから入手できます。
@@ -16,6 +12,8 @@ Windows Workbench (EvergreenUI) は現在プレリリースです。安定版リ
 :::
 
 ビューには 2 つのタブがあります。既定は **Definitions** です。保存されたスタートアップ ビューが Install の場合、Packages は Install タブを選択した状態で開きます。タブの選択状態自体は保存されません。
+
+**Definitions** の一覧で定義を選択すると、入力済みの項目が一覧の横にあるサイズ変更可能な **Definition details** パネルに表示されます。アプリケーション、publisher、バージョン、アーキテクチャ、説明、Evergreen フィルター、セットアップの種類とファイル、状態、定義のパス、エラーを確認できます。
 
 ## Definitions タブ
 

@@ -6,7 +6,7 @@ layout: doc
 Die Evergreen Workbench ist eine grafische Oberfläche zum Erkunden von Anwendungsversionsdaten aus dem PowerShell-Modul [Evergreen](/de-de/about). Sie ist in zwei Editionen verfügbar: als **Windows Workbench** für Windows und als **Web Workbench**, die in jedem modernen Browser ausgeführt wird.
 
 ::: info
-Diese Seite beschreibt die Funktionen und Features von EvergreenUI ab Version **2.0.1-preview**.
+EvergreenUI **2.0.10** ist die erste stabile Version der v2-Reihe.
 :::
 
 ## Windows Workbench und Web Workbench
@@ -20,9 +20,9 @@ Diese Seite beschreibt die Funktionen und Features von EvergreenUI ab Version **
 | **Dashboard** | – | Ja |
 | **Installer herunterladen** | Ja | – |
 | **Bibliotheksverwaltung** | Ja | – |
-| **Definitionen und lokale Installation** | Ja (Vorabversion) | – |
-| **In Intune/Nerdio Manager veröffentlichen** | Ja (Vorabversion) | – |
-| **Microsoft-365-Apps-Pakete** | Ja (Vorabversion) | – |
+| **Definitionen und lokale Installation** | Ja | – |
+| **In Intune/Nerdio Manager veröffentlichen** | Ja | – |
+| **Microsoft-365-Apps-Pakete** | Ja | – |
 | **Scriptfähige Befehle** | Ja (`Ew`) | – |
 | **Als CSV exportieren** | Ja | Ja |
 | **RSS-Feeds** | – | Ja (pro App) |
@@ -31,17 +31,13 @@ Diese Seite beschreibt die Funktionen und Features von EvergreenUI ab Version **
 
 ## Windows Workbench
 
-::: warning Betaversion
-Die Windows Workbench (EvergreenUI) befindet sich derzeit in der Vorabversion. Features und Befehle können sich vor der stabilen Veröffentlichung ändern.
-:::
-
 Die Windows Workbench ist eine WPF-basierte grafische Oberfläche, die als PowerShell-Modul `EvergreenUI` bereitgestellt wird. Sie stellt dieselben Cmdlets bereit, die Sie bereits verwenden (`Get-EvergreenApp`, `Save-EvergreenApp`, `Update-EvergreenLibrary` usw.).
 
 Wichtige Funktionen:
 
 - **Apps** - alle Evergreen-Anwendungen durchsuchen und filtern, sichtbare Spalten auswählen und Downloads in eine Warteschlange stellen
 - **Bibliothek** - Anwendungen oder Versionen in einer lokalen Evergreen-Bibliothek lesen, aktualisieren und gezielt entfernen
-- **Pakete** - `App.json`-Definitionen laden und aktualisieren sowie die lokale Installation testen
+- **Pakete** - `App.json`-Definitionen laden und aktualisieren, Details anzeigen sowie die lokale Installation testen
 - **Intune** - Definitionen mit Win32-Apps vergleichen und Pakete erstellen und veröffentlichen
 - **Nerdio** - Shell Apps vergleichen, Apps und Versionen veröffentlichen und alte Versionen bereinigen
 - **Microsoft 365 Apps** - Office-Pakete für Intune oder Nerdio Manager erstellen und veröffentlichen

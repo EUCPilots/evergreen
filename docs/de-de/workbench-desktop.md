@@ -3,12 +3,8 @@ layout: doc
 ---
 # Windows Workbench verwenden
 
-::: warning Vorabversion
-Windows Workbench (EvergreenUI) befindet sich derzeit in der Vorabversion. Funktionen und Befehle können sich vor der stabilen Veröffentlichung ändern.
-:::
-
 ::: info
-Diese Seite beschreibt die Funktionen von EvergreenUI ab Version **2.0.1-preview**.
+Diese Seite beschreibt EvergreenUI **2.0.10**, die erste stabile Version der v2-Reihe.
 :::
 
 ## Workbench starten
@@ -27,6 +23,8 @@ Beim Start stellt Workbench Fenstergröße und Maximierungsstatus, die zuletzt a
 ## Navigation
 
 Über die Navigationsleiste links wechseln Sie zwischen den Ansichten. Mit dem Schalter oben in der Leiste wechseln Sie zwischen erweiterter und kompakter (nur Symbole) Navigation.
+
+**Settings** und **About** bleiben unten im Footer der Navigationsleiste angeheftet.
 
 | Ansicht | Zweck |
 |---|---|
@@ -121,7 +119,7 @@ Das Entfernen kann nicht rückgängig gemacht werden. Wird der Vorgang vor dem S
 
 ## Packages
 
-Die Packages-Ansicht enthält die beiden Registerkarten **Definitions** und **Install**. Weitere Informationen finden Sie unter [Pakete, Definitionen und lokale Installation](/de-de/workbench-packages).
+Die Packages-Ansicht enthält die beiden Registerkarten **Definitions** und **Install**. Wählen Sie unter **Definitions** eine Definition aus, um ihre Details und Validierungsfehler im größenverstellbaren Bereich neben der Liste anzuzeigen. Weitere Informationen finden Sie unter [Pakete, Definitionen und lokale Installation](/de-de/workbench-packages).
 
 ## Intune
 

@@ -6,7 +6,7 @@ layout: doc
 Evergreen Workbench は、[Evergreen](/ja-jp/about) PowerShell モジュールが追跡するアプリケーション バージョン データを調べるためのグラフィカル インターフェイスです。Windows 向けの **Windows Workbench** と、最新のブラウザーで動作する **Web Workbench** の 2 つのエディションがあります。
 
 ::: info
-このページでは、バージョン **2.0.1-preview** 以降の EvergreenUI の機能について説明します。
+EvergreenUI **2.0.10** は v2 シリーズ初の安定版です。
 :::
 
 ## Windows Workbench と Web Workbench
@@ -20,9 +20,9 @@ Evergreen Workbench は、[Evergreen](/ja-jp/about) PowerShell モジュール�
 | **ダッシュボード** | - | はい |
 | **インストーラーのダウンロード** | はい | - |
 | **ライブラリ管理** | はい | - |
-| **定義とローカル インストール** | はい（プレリリース） | - |
-| **Intune / Nerdio Manager への公開** | はい（プレリリース） | - |
-| **Microsoft 365 Apps パッケージ** | はい（プレリリース） | - |
+| **定義とローカル インストール** | はい | - |
+| **Intune / Nerdio Manager への公開** | はい | - |
+| **Microsoft 365 Apps パッケージ** | はい | - |
 | **スクリプト可能なコマンド** | はい（`Ew`） | - |
 | **CSV へのエクスポート** | はい | はい |
 | **RSS フィード** | - | はい（アプリごと） |
@@ -31,17 +31,13 @@ Evergreen Workbench は、[Evergreen](/ja-jp/about) PowerShell モジュール�
 
 ## Windows Workbench
 
-::: warning ベータ
-Windows Workbench (EvergreenUI) は現在プレリリースです。安定版リリースまでに機能やコマンドが変更される可能性があります。
-:::
-
 Windows Workbench は WPF ベースのグラフィカル フロントエンドで、`EvergreenUI` PowerShell モジュールとして提供されます。既存のコマンドレット（`Get-EvergreenApp`、`Save-EvergreenApp`、`Update-EvergreenLibrary` など）を対話型の Windows インターフェイスで利用できます。
 
 主な機能:
 
 - **Apps** - Evergreen のすべてのアプリを閲覧・絞り込み、表示列を選択し、ダウンロードをキューに登録
 - **Library** - ローカル Evergreen ライブラリのアプリやバージョンを読み取り、更新、選択削除
-- **Packages** - `App.json` 定義を読み込み・更新し、ローカル インストールをテスト
+- **Packages** - `App.json` 定義を読み込み・更新して詳細を確認し、ローカル インストールをテスト
 - **Intune** - 定義を Win32 アプリと比較し、パッケージをビルド・公開
 - **Nerdio** - Shell App を比較し、アプリとバージョンを公開し、古いバージョンを削除
 - **Microsoft 365 Apps** - Office パッケージを Intune または Nerdio Manager にビルド・公開

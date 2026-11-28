@@ -3,12 +3,8 @@ layout: doc
 ---
 # Windows Workbench のインストール
 
-::: warning ベータ
-Windows Workbench (EvergreenUI) は現在プレリリースです。`-AllowPrerelease` フラグを指定してインストールしてください。安定版リリースまでに機能やコマンドが変更される可能性があります。
-:::
-
 ::: info
-このページでは、バージョン **2.0.1-preview** 以降の EvergreenUI の機能について説明します。
+EvergreenUI **2.0.10** は v2 シリーズ初の安定版です。
 :::
 
 ## 要件
@@ -34,6 +30,8 @@ Evergreen モジュールが唯一の必須依存関係です。次のモジュ�
 | `Microsoft.Graph.Authentication` | Microsoft Intune へのサインイン |
 | `Az.Accounts`、`Az.Resources`、`Az.Storage` | Azure/Nerdio ストレージの検出と公開 |
 
+インポート時に、EvergreenUI はコマンド用にインストール済みの Evergreen のうち最も新しいバージョンを読み込みます。
+
 ```powershell
 Install-Module -Name IntuneWin32App, Microsoft.Graph.Authentication -Scope CurrentUser
 Install-Module -Name Az.Accounts, Az.Resources, Az.Storage -Scope CurrentUser
@@ -43,20 +41,20 @@ Install-Module -Name Az.Accounts, Az.Resources, Az.Storage -Scope CurrentUser
 
 EvergreenUI モジュールは PowerShell Gallery で公開されています。[EvergreenUI](https://www.powershellgallery.com/packages/EvergreenUI/) を参照してください。
 
-EvergreenUI は現在プレリリース モジュールのため、`-AllowPrerelease` フラグを含める必要があります。
+安定版の EvergreenUI は `-AllowPrerelease` フラグを指定せずにインストールします。
 
 ```powershell
-Install-Module -Name EvergreenUI -AllowPrerelease
+Install-Module -Name EvergreenUI
 ```
 
 Evergreen モジュールは EvergreenUI モジュール マニフェストで依存関係として定義されています。Evergreen がまだインストールされていない場合、PowerShell が自動的にインストールします。
 
 ### モジュールの更新
 
-最新のプレリリース バージョンに更新するには、次のようにします。
+最新の安定版に更新するには、次のようにします。
 
 ```powershell
-Update-Module -Name EvergreenUI -AllowPrerelease -Force
+Update-Module -Name EvergreenUI -Force
 ```
 
 ## ソースからインストールする

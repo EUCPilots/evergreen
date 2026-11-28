@@ -3,12 +3,8 @@ layout: doc
 ---
 # Installer Windows Workbench
 
-::: warning Bêta
-Windows Workbench (EvergreenUI) est actuellement en préversion. Installez-le avec l’indicateur `-AllowPrerelease`. Les fonctionnalités et les commandes peuvent changer avant la version stable.
-:::
-
 ::: info
-Cette page décrit les fonctionnalités d’EvergreenUI à partir de la version **2.0.1-preview**.
+EvergreenUI **2.0.10** est la première version stable de la série v2.
 :::
 
 ## Prérequis
@@ -34,6 +30,8 @@ Le module Evergreen est la seule dépendance requise. Les modules suivants sont 
 | `Microsoft.Graph.Authentication` | Connexion à Microsoft Intune |
 | `Az.Accounts`, `Az.Resources`, `Az.Storage` | Détection du stockage Azure/Nerdio et publication |
 
+À l’importation, EvergreenUI charge la version installée la plus récente du module Evergreen pour ses commandes.
+
 ```powershell
 Install-Module -Name IntuneWin32App, Microsoft.Graph.Authentication -Scope CurrentUser
 Install-Module -Name Az.Accounts, Az.Resources, Az.Storage -Scope CurrentUser
@@ -43,20 +41,20 @@ Install-Module -Name Az.Accounts, Az.Resources, Az.Storage -Scope CurrentUser
 
 Le module EvergreenUI est publié dans PowerShell Gallery : [EvergreenUI](https://www.powershellgallery.com/packages/EvergreenUI/).
 
-Comme EvergreenUI est actuellement un module en préversion, vous devez inclure l’indicateur `-AllowPrerelease` :
+Installez la version stable d’EvergreenUI sans l’indicateur `-AllowPrerelease` :
 
 ```powershell
-Install-Module -Name EvergreenUI -AllowPrerelease
+Install-Module -Name EvergreenUI
 ```
 
 Le module Evergreen est déclaré comme dépendance dans le manifeste du module EvergreenUI. Si Evergreen n’est pas déjà installé, PowerShell l’installera automatiquement.
 
 ### Mettre à jour le module
 
-Pour installer la dernière version préliminaire :
+Pour installer la dernière version stable :
 
 ```powershell
-Update-Module -Name EvergreenUI -AllowPrerelease -Force
+Update-Module -Name EvergreenUI -Force
 ```
 
 ## Installer depuis les sources

@@ -3,11 +3,7 @@ layout: doc
 ---
 # Windows Workbench-Befehlsreferenz
 
-::: warning Vorabversion
-Windows Workbench (EvergreenUI) befindet sich derzeit in der Vorabversion. Funktionen und Befehle können sich vor der stabilen Veröffentlichung ändern.
-:::
-
-Beim Importieren des EvergreenUI-Moduls wird eine PowerShell-API ohne Benutzeroberfläche verfügbar, ohne WPF zu laden. Das Workbench-Fenster verwendet dieselben öffentlichen Befehle; alle Funktionen lassen sich daher skripten. Mit `Get-Help <command> -Full` finden Sie Parameter und Beispiele.
+Beim Importieren des EvergreenUI-Moduls wird eine PowerShell-API ohne Benutzeroberfläche verfügbar, ohne WPF zu laden. Für seine Befehle lädt das Modul die höchste installierte Evergreen-Version. Das Workbench-Fenster verwendet dieselben öffentlichen Befehle; alle Funktionen lassen sich daher skripten. Mit `Get-Help <command> -Full` finden Sie Parameter und Beispiele.
 
 ```powershell
 Import-Module EvergreenUI

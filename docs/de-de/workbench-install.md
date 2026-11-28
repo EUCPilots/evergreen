@@ -3,12 +3,8 @@ layout: doc
 ---
 # Windows Workbench installieren
 
-::: warning Betaversion
-Windows Workbench (EvergreenUI) befindet sich derzeit in der Vorabversion. Installieren Sie sie mit dem Flag `-AllowPrerelease`. Funktionen und Befehle können sich vor der stabilen Veröffentlichung ändern.
-:::
-
 ::: info
-Diese Seite beschreibt die Funktionen und Features von EvergreenUI ab Version **2.0.1-preview**.
+EvergreenUI **2.0.10** ist die erste stabile Version der v2-Reihe.
 :::
 
 ## Voraussetzungen
@@ -34,6 +30,8 @@ Das Evergreen-Modul ist die einzige erforderliche Abhängigkeit. Diese Module si
 | `Microsoft.Graph.Authentication` | Anmeldung bei Microsoft Intune |
 | `Az.Accounts`, `Az.Resources`, `Az.Storage` | Azure-/Nerdio-Speicherermittlung und Veröffentlichung |
 
+Beim Import lädt EvergreenUI die höchste installierte Evergreen-Version für seine Befehle.
+
 ```powershell
 Install-Module -Name IntuneWin32App, Microsoft.Graph.Authentication -Scope CurrentUser
 Install-Module -Name Az.Accounts, Az.Resources, Az.Storage -Scope CurrentUser
@@ -43,20 +41,20 @@ Install-Module -Name Az.Accounts, Az.Resources, Az.Storage -Scope CurrentUser
 
 Das EvergreenUI-Modul wird in der PowerShell Gallery veröffentlicht: [EvergreenUI](https://www.powershellgallery.com/packages/EvergreenUI/).
 
-Da sich EvergreenUI derzeit in der Vorabversion befindet, müssen Sie das Flag `-AllowPrerelease` angeben:
+Installieren Sie die stabile EvergreenUI-Version ohne das Flag `-AllowPrerelease`:
 
 ```powershell
-Install-Module -Name EvergreenUI -AllowPrerelease
+Install-Module -Name EvergreenUI
 ```
 
 Das Evergreen-Modul ist im EvergreenUI-Modulmanifest als Abhängigkeit aufgeführt. Wenn Evergreen noch nicht installiert ist, installiert PowerShell es automatisch.
 
 ### Modul aktualisieren
 
-So aktualisieren Sie auf die neueste Vorabversion:
+So aktualisieren Sie auf die neueste stabile Version:
 
 ```powershell
-Update-Module -Name EvergreenUI -AllowPrerelease -Force
+Update-Module -Name EvergreenUI -Force
 ```
 
 ## Installation aus dem Quellcode

@@ -3,10 +3,6 @@ layout: doc
 ---
 # Packages, définitions et installation locale
 
-::: warning Préversion
-Windows Workbench (EvergreenUI) est actuellement en préversion. Les fonctionnalités et les commandes peuvent changer avant la version stable.
-:::
-
 La vue **Packages** utilise des définitions `App.json`. Une définition décrit une application, la façon de trouver son dernier installateur avec Evergreen et la façon de la détecter sur un ordinateur. Les mêmes définitions servent à l’installation locale et à la publication dans Intune.
 
 Les définitions sont disponibles dans le dépôt [evergreen-packages](https://github.com/EUCPilots/evergreen-packages).
@@ -16,6 +12,8 @@ Validez les définitions de packages avant de les utiliser. À terme, l’object
 :::
 
 La vue comporte deux onglets : **Definitions**, affiché par défaut, et **Install**. Si la vue de démarrage enregistrée est Install, Packages s’ouvre sur cet onglet. La sélection de l’onglet n’est pas enregistrée.
+
+Sélectionnez une définition dans la liste **Definitions** pour afficher ses champs renseignés dans le panneau **Definition details** redimensionnable à côté de la liste. Il peut afficher l’application, l’éditeur, la version, l’architecture, la description, le filtre Evergreen, le type et le fichier d’installation, l’état, le chemin de la définition et les erreurs.
 
 ## Onglet Definitions
 

@@ -6,7 +6,7 @@ layout: doc
 The Evergreen Workbench is a graphical interface for exploring application version data from the [Evergreen](/about) PowerShell module. It is available in two editions - a **Windows Workbench**, and a **Web Workbench** that runs in any modern browser.
 
 ::: info
-This page reflects EvergreenUI features and functions starting with version **2.0.5-preview**.
+EvergreenUI **2.0.10** is the first stable release in the v2 series.
 :::
 
 ## Windows vs Web
@@ -20,9 +20,9 @@ This page reflects EvergreenUI features and functions starting with version **2.
 | **Dashboard** | - | Yes |
 | **Download installers** | Yes | - |
 | **Library management** | Yes | - |
-| **Definitions and local install** | Yes (pre-release) | - |
-| **Publish to Intune / Nerdio Manager** | Yes (pre-release) | - |
-| **Microsoft 365 Apps packages** | Yes (pre-release) | - |
+| **Definitions and local install** | Yes | - |
+| **Publish to Intune / Nerdio Manager** | Yes | - |
+| **Microsoft 365 Apps packages** | Yes | - |
 | **Scriptable commands** | Yes (`Ew` commands) | - |
 | **Export to CSV** | Yes | Yes |
 | **RSS feeds** | - | Yes (per app) |
@@ -31,17 +31,13 @@ This page reflects EvergreenUI features and functions starting with version **2.
 
 ## Windows Workbench
 
-::: warning Beta
-The Windows Workbench (EvergreenUI) is currently in pre-release. Features and commands may change before the stable release.
-:::
-
 The Windows Workbench is a WPF-based graphical frontend shipped as the `EvergreenUI` PowerShell module. It wraps the same cmdlets you already use (`Get-EvergreenApp`, `Save-EvergreenApp`, `Update-EvergreenLibrary`, etc.) behind an interactive Windows desktop interface.
 
 Key capabilities:
 
 - **Apps** - browse and filter every Evergreen application, choose visible columns, export to CSV, and queue downloads across applications
 - **Library** - read, update and selectively remove applications or versions in a local Evergreen library
-- **Packages** - load and update `App.json` definitions and test local installation with architecture safeguards
+- **Packages** - load and update `App.json` definitions, inspect definition details, and test local installation with architecture safeguards
 - **Intune** - compare definitions with Win32 apps, then build and publish them with supersedence
 - **Nerdio** - compare Shell Apps, publish apps and versions, and prune old versions
 - **Microsoft 365 Apps** - build and publish Office packages to Intune or Nerdio Manager

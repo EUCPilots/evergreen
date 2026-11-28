@@ -3,10 +3,6 @@ layout: doc
 ---
 # Pakete, Definitionen und lokale Installation
 
-::: warning Vorabversion
-Windows Workbench (EvergreenUI) befindet sich derzeit in der Vorabversion. Funktionen und Befehle können sich vor der stabilen Veröffentlichung ändern.
-:::
-
 Die Ansicht **Packages** verwendet `App.json`-Definitionen. Eine Definition beschreibt eine Anwendung, wie Evergreen den neuesten Installer findet und wie die Anwendung auf einem Computer erkannt wird. Dieselben Definitionen dienen der lokalen Installation und der Veröffentlichung in Intune.
 
 Definitionen stehen im Repository [evergreen-packages](https://github.com/EUCPilots/evergreen-packages) zur Verfügung.
@@ -16,6 +12,8 @@ Validieren Sie Paketdefinitionen vor ihrer Verwendung. Langfristig ist eine einh
 :::
 
 Die Ansicht enthält zwei Registerkarten. Standardmäßig ist **Definitions** ausgewählt. Wenn als Startansicht Install gespeichert ist, wird Packages mit ausgewählter Registerkarte Install geöffnet. Die Registerkartenauswahl wird nicht gespeichert.
+
+Wählen Sie in der Liste **Definitions** eine Definition aus, um die ausgefüllten Felder im größenverstellbaren Bereich **Definition details** neben der Liste anzuzeigen. Der Bereich kann Anwendung, Publisher, Version, Architektur, Beschreibung, Evergreen-Filter, Setup-Typ und -Datei, Status, Definitionspfad und Fehler enthalten.
 
 ## Registerkarte Definitions
 

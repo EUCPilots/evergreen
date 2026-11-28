@@ -3,11 +3,7 @@ layout: doc
 ---
 # Windows Workbench コマンド リファレンス
 
-::: warning プレリリース
-Windows Workbench (EvergreenUI) は現在プレリリースです。安定版リリースまでに機能やコマンドが変更される可能性があります。
-:::
-
-EvergreenUI モジュールをインポートすると、WPF を読み込まずにヘッドレス PowerShell API が利用可能になります。Workbench ウィンドウも同じ公開コマンドを呼び出すため、すべての機能をスクリプトから実行できます。パラメーターや例は `Get-Help <command> -Full` で確認してください。
+EvergreenUI モジュールをインポートすると、WPF を読み込まずにヘッドレス PowerShell API が利用可能になります。コマンド用にインストール済みの Evergreen のうち最も新しいバージョンが読み込まれます。Workbench ウィンドウも同じ公開コマンドを呼び出すため、すべての機能をスクリプトから実行できます。パラメーターや例は `Get-Help <command> -Full` で確認してください。
 
 ```powershell
 Import-Module EvergreenUI

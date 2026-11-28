@@ -6,7 +6,7 @@ layout: doc
 Evergreen Workbench est une interface graphique qui permet d’explorer les données de version des applications du module PowerShell [Evergreen](/fr-fr/about). Il existe en deux éditions : **Windows Workbench** pour Windows et **Web Workbench**, qui s’exécute dans tout navigateur moderne.
 
 ::: info
-Cette page décrit les fonctionnalités d’EvergreenUI à partir de la version **2.0.1-preview**.
+EvergreenUI **2.0.10** est la première version stable de la série v2.
 :::
 
 ## Windows Workbench et Web Workbench
@@ -20,9 +20,9 @@ Cette page décrit les fonctionnalités d’EvergreenUI à partir de la version 
 | **Tableau de bord** | - | Oui |
 | **Télécharger les programmes d’installation** | Oui | - |
 | **Gérer les bibliothèques** | Oui | - |
-| **Définitions et installation locale** | Oui (préversion) | - |
-| **Publier dans Intune / Nerdio Manager** | Oui (préversion) | - |
-| **Packages Microsoft 365 Apps** | Oui (préversion) | - |
+| **Définitions et installation locale** | Oui | - |
+| **Publier dans Intune / Nerdio Manager** | Oui | - |
+| **Packages Microsoft 365 Apps** | Oui | - |
 | **Commandes scriptables** | Oui (`Ew`) | - |
 | **Exporter au format CSV** | Oui | Oui |
 | **Flux RSS** | - | Oui (par application) |
@@ -31,17 +31,13 @@ Cette page décrit les fonctionnalités d’EvergreenUI à partir de la version 
 
 ## Windows Workbench
 
-::: warning Bêta
-Windows Workbench (EvergreenUI) est actuellement en préversion. Les fonctionnalités et les commandes peuvent changer avant la version stable.
-:::
-
 Windows Workbench est une interface graphique WPF distribuée sous forme de module PowerShell `EvergreenUI`. Elle expose les mêmes applets de commande que vous utilisez déjà (`Get-EvergreenApp`, `Save-EvergreenApp`, `Update-EvergreenLibrary`, etc.) dans une interface Windows interactive.
 
 Fonctionnalités principales :
 
 - **Applications** - parcourir et filtrer chaque application Evergreen, choisir les colonnes visibles, exporter au format CSV et mettre des téléchargements en file d’attente
 - **Bibliothèque** - lire, mettre à jour et supprimer sélectivement des applications ou des versions
-- **Packages** - charger et mettre à jour les définitions `App.json` et tester l’installation locale
+- **Packages** - charger et mettre à jour les définitions `App.json`, consulter leurs détails et tester l’installation locale
 - **Intune** - comparer les définitions aux applications Win32, puis créer et publier les packages
 - **Nerdio** - comparer les applications Shell, publier des applications et des versions, puis supprimer les anciennes versions
 - **Microsoft 365 Apps** - créer et publier des packages Office vers Intune ou Nerdio Manager

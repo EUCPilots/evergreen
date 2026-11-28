@@ -3,11 +3,7 @@ layout: doc
 ---
 # Referencia de comandos de Windows Workbench
 
-::: warning Versión preliminar
-Windows Workbench (EvergreenUI) está actualmente en versión preliminar. Las características y los comandos pueden cambiar antes de la versión estable.
-:::
-
-Al importar el módulo EvergreenUI, se carga una API de PowerShell sin interfaz gráfica y sin cargar WPF. La ventana de Workbench utiliza los mismos comandos públicos, por lo que todas sus funciones se pueden ejecutar mediante scripts. Use `Get-Help <command> -Full` para consultar los parámetros y ejemplos.
+Al importar el módulo EvergreenUI, se carga una API de PowerShell sin interfaz gráfica y sin cargar WPF. Para sus comandos, el módulo carga la versión instalada más alta de Evergreen. La ventana de Workbench utiliza los mismos comandos públicos, por lo que todas sus funciones se pueden ejecutar mediante scripts. Use `Get-Help <command> -Full` para consultar los parámetros y ejemplos.
 
 ```powershell
 Import-Module EvergreenUI

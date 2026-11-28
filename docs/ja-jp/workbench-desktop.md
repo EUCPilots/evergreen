@@ -3,12 +3,8 @@ layout: doc
 ---
 # Windows Workbench の使い方
 
-::: warning プレリリース
-Windows Workbench (EvergreenUI) は現在プレリリースです。安定版リリースまでに機能やコマンドが変更される可能性があります。
-:::
-
 ::: info
-このページでは、バージョン **2.0.1-preview** 以降の EvergreenUI の機能について説明します。
+このページでは、v2 シリーズ初の安定版である EvergreenUI **2.0.10** について説明します。
 :::
 
 ## Workbench の起動
@@ -27,6 +23,8 @@ Start-EvergreenWorkbench
 ## ナビゲーション
 
 左側のナビゲーション レールでメイン ビューを切り替えます。レール上部の切り替えボタンを使うと、展開表示とコンパクト表示（アイコンのみ）を切り替えられます。
+
+**Settings** と **About** はナビゲーション レール下部のフッターに固定されています。
 
 | ビュー | 目的 |
 |---|---|
@@ -121,7 +119,7 @@ Library ビューでは、初期化済みの [Evergreen ライブラリ](/ja-jp/
 
 ## Packages
 
-Packages ビューには **Definitions** と **Install** の 2 つのタブがあります。詳しくは[パッケージ、定義、ローカル インストール](/ja-jp/workbench-packages)を参照してください。
+Packages ビューには **Definitions** と **Install** の 2 つのタブがあります。**Definitions** で定義を選択すると、詳細と検証エラーが一覧の横にあるサイズ変更可能なパネルに表示されます。詳しくは[パッケージ、定義、ローカル インストール](/ja-jp/workbench-packages)を参照してください。
 
 ## Intune
 

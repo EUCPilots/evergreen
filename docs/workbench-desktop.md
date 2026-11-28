@@ -3,12 +3,8 @@ layout: doc
 ---
 # Using the Windows Workbench
 
-::: warning Pre-release
-The Windows Workbench (EvergreenUI) is currently in pre-release. Features and commands may change before the stable release.
-:::
-
 ::: info
-This page reflects EvergreenUI features and functions starting with version **2.0.5-preview**.
+This page reflects EvergreenUI **2.0.10**, the first stable release in the v2 series.
 :::
 
 ## Launching the Workbench
@@ -27,6 +23,8 @@ The Workbench restores its window size and maximised state, the last page you vi
 ## Navigation
 
 The navigation rail on the left switches between the main views. Use the toggle at the top of the rail to switch between expanded and compact (icon only) navigation.
+
+**Settings** and **About** stay pinned in the footer at the bottom of the navigation rail.
 
 | View | Purpose |
 |---|---|
@@ -121,7 +119,7 @@ Removal cannot be undone. If deletion stops before the manifest is written, rows
 
 ## Packages
 
-The Packages view has two tabs, **Definitions** and **Install**. See [Packages, definitions and local install](/workbench-packages) for details.
+The Packages view has two tabs, **Definitions** and **Install**. In **Definitions**, select a definition to view its details and any validation error in the resizable panel beside the list. See [Packages, definitions and local install](/workbench-packages) for details.
 
 ## Intune
 

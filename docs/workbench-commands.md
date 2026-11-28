@@ -3,11 +3,7 @@ layout: doc
 ---
 # Windows Workbench command reference
 
-::: warning Pre-release
-The Windows Workbench (EvergreenUI) is currently in pre-release. Features and commands may change before the stable release.
-:::
-
-Importing the EvergreenUI module loads a headless PowerShell API without loading WPF. The Workbench window calls the same public commands, so everything it does can be scripted. Use `Get-Help <command> -Full` for parameters and examples.
+Importing the EvergreenUI module loads a headless PowerShell API without loading WPF. It loads the highest installed Evergreen version for its commands. The Workbench window calls the same public commands, so everything it does can be scripted. Use `Get-Help <command> -Full` for parameters and examples.
 
 ```powershell
 Import-Module EvergreenUI

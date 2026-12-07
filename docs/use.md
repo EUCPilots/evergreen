@@ -7,7 +7,7 @@ layout: doc
 
 `Get-EvergreenApp` is used to return application details by specifying an application with the `-Name` parameter.
 
-For example, let's find the latest version of the Microsoft FSLogix Apps agent:
+For example, find the latest version of the Microsoft FSLogix Apps agent:
 
 ```powershell
 Get-EvergreenApp -Name "MicrosoftFSLogixApps"
@@ -26,10 +26,10 @@ All output properties are strings that can be acted on with other functions and 
 
 ## Output
 
-Each Evergreen application returns at least two properties in the object is sends to the pipeline:
+Each Evergreen application sends at least two properties to the pipeline:
 
 * `Version` - a string property that is the version number of the application. If you need these in a version format, cast them with `[System.Version]`
-* `URI` - a string property that is the download location for the latest version of the application. These will be publicly available locations that provide installers in typically Windows installer formats, e.g., `exe`, `msi`. Some downloads may be in other formats, such as `zip` that will need to be extracted before install
+* `URI` - a string property that is the download location for the latest version of the application. These locations are publicly available and typically provide installers in Windows installer formats, such as `exe` or `msi`. Some downloads use other formats, such as `zip`, that require extraction before installation.
 
 ::: tip Understanding output
 Because there is no standard output format from each vendor, and even for some applications from the same vendor, Evergreen is unable to return the same data for all apps, so the data returned may vary.
@@ -38,14 +38,14 @@ Because there is no standard output format from each vendor, and even for some a
 Several applications may include additional properties in their output, which will often require filtering, including:
 
 * `Architecture` - the processor architecture of the installer
-* `Type` - an application may return installer downloads in `exe`, `msi`, `zip`, format etc. In some instances, `Type` may return slightly different data
+* `Type` - an application may return installer downloads in formats such as `exe`, `msi`, or `zip`. In some instances, `Type` may return slightly different data
 * `Ring`, `Channel`, and/or `Release` - some applications include different release rings or channels for enterprise use. The value of this property is often unique to that application
 * `Language` - some application installers may support specific languages
 * `Date` - in some cases, Evergreen can return the release date of the returned version
 
 ## Use Output
 
-With the output we can download the latest version of Microsoft Teams before copying it to a target location or installing it directly to the current system. The following commands filters `Get-EvergreenApp -Name MicrosoftTeams` to get the latest version and download, then downloads the installer with `Save-EvergreenApp` and finally uses `msiexec` to install Teams in a VDI supported configuration:
+You can use the output to download the latest Microsoft Teams installer, copy it to a target location, or install it directly on the current system. The following commands filter `Get-EvergreenApp -Name MicrosoftTeams` to select the latest x64 Enterprise MSI, download it with `Save-EvergreenApp`, and install Teams with `msiexec` in a VDI configuration:
 
 ```powershell
 $Teams = Get-EvergreenApp -Name "MicrosoftTeams" | Where-Object { $_.Architecture -eq "x64" -and $_.Ring -eq "General" -and $_.Type -eq "msi" }

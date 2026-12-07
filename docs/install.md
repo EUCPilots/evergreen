@@ -12,7 +12,7 @@ Evergreen supports Windows PowerShell 5.1 and PowerShell 7.0+. Evergreen should 
 The Evergreen module is published to the PowerShell Gallery and can be found here: [Evergreen](https://www.powershellgallery.com/packages/Evergreen/).
 
 ::: info
-Installing Evergreen from the PowerShell Gallery is the recommend way to install the module.
+Installing Evergreen from the PowerShell Gallery is the recommended way to install the module.
 :::
 
 The module can be installed from the gallery with:
@@ -66,11 +66,11 @@ Common PowerShell module paths include:
 * All Users: `%ProgramFiles%\WindowsPowerShell\Modules\`
 * OneDrive: `$env:OneDrive\Documents\WindowsPowerShell\Modules\`
 
-To install from the repository
+To install from the repository:
 
-1. Download the `main branch` to your workstation
-2. Copy the contents of the Evergreen folder onto your workstation into the desired PowerShell Module path
-3. Open a Powershell console with the Run as Administrator option
+1. Download the `main` branch to your workstation
+2. Copy the contents of the Evergreen folder into the desired PowerShell module path
+3. Open a PowerShell console with the Run as Administrator option
 4. Run `Set-ExecutionPolicy` using the parameter `RemoteSigned` or `Bypass`
 5. Unblock the files with `Get-ChildItem -Path <path to module> -Recurse | Unblock-File`
 

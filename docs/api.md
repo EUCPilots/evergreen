@@ -3,7 +3,7 @@ layout: doc
 ---
 # How to use the Evergreen API
 
-::: warning **The Evergreen API is provided free of charge - please don't abuse it**.
+::: warning **The Evergreen API is provided free of charge. Please don't abuse it**.
 The API is provided on the free tier of Cloudflare Workers which allows up to 100,000 total requests per day. Be kind with your usage of the API so the requests are not exhausted and available for everyone.
 :::
 

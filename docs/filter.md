@@ -5,7 +5,7 @@ layout: doc
 
 ## Filter with Where-Object
 
-Where an application returns more than one object to the pipeline, you may want to filter the output with `Where-Object`. For example, `Get-EvergreenApp -Name MicrosoftTeams` returns both the `x86`, `x64`, and `ARM64` versions of the **Consumer** and **Enterprise** release rings ot the Microsoft Teams installer. To return just the 64-bit, Enterprise version of teams, we can filter the output with `Where-Object`:
+Where an application returns more than one object to the pipeline, you can filter the output with `Where-Object`. For example, `Get-EvergreenApp -Name MicrosoftTeams` returns the `x86`, `x64`, and `ARM64` versions of the **Consumer** and **Enterprise** Microsoft Teams installers. To return only the 64-bit Enterprise version of Teams, filter the output with `Where-Object`:
 
 ```powershell
 Get-EvergreenApp -Name "MicrosoftTeams" | Where-Object { $_.Architecture -eq "x64" -and $_.Release -eq "Enterprise" }
@@ -43,7 +43,7 @@ URI          : https://installer.teams.static.microsoft/production-windows-x64/2
 
 Evergreen supports automatic filtering of the output from `Get-EvergreenApp` and `Get-EvergreenAppFromApi` by adding output filters to the Evergreen apps cache directory. If the filter file exists, the output will always return the same filtered objects automatically.
 
-The filters are added to the `/Evergreen/Filters` directory, along side the cached `Apps` and `Manifests` directories.. For example, adding `%LocalAppData%\Evergreen\Filters\MicrosoftTeams.json` with the following content will filter the output from `Get-EvergreenApp` in the same way as specifying `Where-Object` directly:
+Filters are stored in the `/Evergreen/Filters` directory, alongside the cached `Apps` and `Manifests` directories. For example, adding `%LocalAppData%\Evergreen\Filters\MicrosoftTeams.json` with the following content filters `Get-EvergreenApp` output in the same way as specifying `Where-Object` directly:
 
 ```json
 {

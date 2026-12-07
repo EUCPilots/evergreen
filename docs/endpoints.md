@@ -67,7 +67,7 @@ Get-EvergreenEndpointFromApi | ForEach-Object {
 The API provides two lists of endpoints - URLs used by Evergreen to determine application versions and downloads, and URLs used to download application installers.
 
 ::: warning **A custom user agent is required**.
-The default user agents of most tools will be blocked to minimise the abuse of the API. Please provide a custom user agent when using tools such as PowerShell, wget, or curl etc. Please specify a custom user agent that will assist in troubleshooting and understand who is using the API (logging data is not made public). For example, specify a custom user agent in the form of "company name/location", or similar.
+The default user agents of most tools are blocked to reduce API abuse. Use a custom user agent with tools such as PowerShell, wget, or curl. Choose a value that identifies the caller and helps with troubleshooting, such as "company name/location". Logging data is not made public.
 :::
 
 ### Return a list of URLs used to determine application versions

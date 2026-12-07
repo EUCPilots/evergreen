@@ -130,7 +130,7 @@ Most [supported languages](https://www.mozilla.org/en-US/firefox/all/#product-de
 
 Returning the latest version and download for OBS Studio may fail when the OBS Project modifies the availability of the update manifest at `https://obsproject.com/update_studio/manifest.json`. `Get-EvergreenApp -Name OBSStudio` will return a 404 error. The only recourse is to wait until the OBS Project makes the manifest available again.
 
-Evergreen could query versions from the GitHub repository; however, the the OBS Project does not consistently maintain releases in the repository. In some instances a specific release of OBS Studio may address an issue with the macOS version only and `OBSStudio` would then return no results.
+Evergreen could query versions from the GitHub repository; however, the OBS Project does not consistently maintain releases in the repository. In some instances, a specific OBS Studio release may address an issue in the macOS version only, and `OBSStudio` would then return no results.
 
 Also see [Get-EvergreenApp OBSStudio not working due to a 404 errors](https://github.com/eucpilots/evergreen-module/issues/184).
 

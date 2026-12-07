@@ -5,7 +5,7 @@ layout: doc
 
 ## Using Update-Evergreen
 
-After the Evergreen module is installed, the supported application functions need to be downloaded with `Update-Evergreen`. This function displays readable status that should work for an interactive session and non-interactive CI deployments (e.g. Azure Pipelines and Github Workflows).
+After the Evergreen module is installed, download the supported application functions with `Update-Evergreen`. This function displays readable status for interactive sessions and non-interactive CI deployments, such as Azure Pipelines and GitHub Workflows.
 
 ::: warning
 The Evergreen module requires the application functions and manifests to work. Ensure that you run `Update-Evergreen` as the first action after installing Evergreen.
@@ -25,9 +25,9 @@ When importing Evergreen where the local cache is out of date, you will be promp
 
 ### Updating to a specific release
 
-The default behaviour of `Update-Evergreen` is to update the the latest release from the [eucpilots/evergreen-apps](https://github.com/EUCPilots/evergreen-apps) repository. There may be instances where you want to download a specific release instead of the latest. 
+The default behaviour of `Update-Evergreen` is to update to the latest release from the [eucpilots/evergreen-apps](https://github.com/EUCPilots/evergreen-apps) repository. There may be instances where you want to download a specific release instead of the latest.
 
-`Update-Evergreen` supports the `-Release` parameter. This accepts a release tag similar to `v25.10.02.22`. The -`Force` parameter is required then specifing a release:
+`Update-Evergreen` supports the `-Release` parameter. This accepts a release tag similar to `v25.10.02.22`. The `-Force` parameter is required when specifying a release:
 
 ```powershell
 Update-Evergreen -Release "v25.10.02.22" -Force

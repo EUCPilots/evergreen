@@ -130,7 +130,7 @@ VERBOSE: Resolve-SystemNetWebRequest: Resolved to: [https://cdn.zoom.us/prod/vdi
 VERBOSE: Get-EvergreenApp: Output result from: /Users/aaron/Projects/evergreen/Evergreen/Apps/Get-Zoom.ps1.
 ```
 
-In this request we can see there's an issue at `https://zoom.us/client/latest/ZoomRooms.exe`. Validating this URL in the browser or with `Invoke-WebRequest` we can see the the source is unavailable. The vendor may have temporarily moved the source, thus Evergreen will work once the source is available again. If the vendor has updated the source location permanently, Evergreen will require updates to use the new source locations.
+In this request, the issue is at `https://zoom.us/client/latest/ZoomRooms.exe`. Validating the URL in a browser or with `Invoke-WebRequest` shows that the source is unavailable. The vendor may have temporarily moved the source, in which case Evergreen will work once the source is available again. If the vendor has permanently changed the source location, Evergreen will require an update to use the new location.
 
 ## Output Errors
 

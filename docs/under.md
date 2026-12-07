@@ -3,9 +3,9 @@ layout: doc
 ---
 # Under the hood
 
-Evergreen is a self-contained PowerShell module, that once installed does not require access to any additional content other than official vendor sources used to retrieve details for a specified application.
+Evergreen is a self-contained PowerShell module. After installation, it does not need access to any content other than the official vendor sources used to retrieve details for a specified application.
 
-Due to Evergreen's approach to finding the latest version and download URL for an application, custom code is required for most applications. While some applications have a common source location such as GitHub (that provides an API for releases), most applications require querying an application specific API or site to return details for that application.
+Evergreen uses custom code for most applications to find the latest version and download URL. Some applications use a common source such as GitHub, which provides a releases API, but most require an application-specific API or website.
 
 ## Module structure
 
@@ -39,9 +39,9 @@ The `Public` folder includes all functions exported from Evergreen:
 
 The `Apps` folder includes application specific functions that do the hard work of determining details for the target application.
 
-For example, `Get-MicrosoftEdge` queries the official Edge versions list hosted at `https://edgeupdates.microsoft.com/api/products`. This allows the function to use the same process that Edge itself uses to determine the latest version of Edge and the URL to download the installer. When using `Get-EvergreenApp -Name MicrosoftEdge`, `Get-EvergreenApp` calls `Get-MicrosoftEdge` and passes the result back to the pipeline.
+For example, `Get-MicrosoftEdge` queries the official Edge versions list hosted at `https://edgeupdates.microsoft.com/api/products`. This lets the function use the same process Edge uses to determine the latest version and installer URL. When you run `Get-EvergreenApp -Name MicrosoftEdge`, `Get-EvergreenApp` calls `Get-MicrosoftEdge` and passes the result to the pipeline.
 
-While most functions includes code unique to that application, several applications use GitHub or SourceForge as a source to determine application versions and updates thus these functions can use more shared code than other functions.
+Most application functions include code unique to that application. Several functions use GitHub or SourceForge to determine application versions and updates, allowing them to share more code.
 
 ### Manifests
 
@@ -62,11 +62,11 @@ Each application includes a manifest file in JSON format that includes details t
 }
 ```
 
-Additionally, each manifest defines the property `Install` that includes details about installing the application; however, note that while this is included for many applications, this isn't intended to provide a definitive construct for installing applications.
+Each manifest also defines an `Install` property with details about installing the application. Although many applications include this property, it is not intended to provide a definitive installation process.
 
 ### Private
 
-The `Private` folder includes re-usable code, used by many of the application functions. Several key functions include:
+The `Private` folder includes reusable code used by many application functions. Several key functions include:
 
 * `Get-GitHubRepoRelease` - returns releases from a target GitHub repository
 * `Get-SourceForgeRepoRelease` - returns releases from a target SourceForge repository
